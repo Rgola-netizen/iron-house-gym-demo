@@ -1,0 +1,6 @@
+{
+  "name": "IRON HOUSE FITNESS",
+  "description": "A luxury strength, conditioning, and personal training gym offering Olympic lifting spaces, expert coaches, and flexible memberships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
